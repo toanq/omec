@@ -1,0 +1,21 @@
+# agent/tooling scratch
+.claude-flow/
+.claude/
+
+# build artifacts (render output at repo root; docs/ is kept on purpose)
+/*.stl
+/*.3mf
+/*.amf
+/*.off
+/*.png
+
+# FreeCAD backups / locks
+*.FCBak
+*.FCStd1
+*.FCStd.lock
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
